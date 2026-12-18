@@ -1,0 +1,10 @@
+{
+  "name": "railway-safety-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "철도안전법 학습 도구 (정적 사이트) 및 시험지 DOCX 생성기",
+  "scripts": {
+    "validate": "node tools/validate.js",
+    "start": "python -m http.server 8000 --directory web"
+  }
+}

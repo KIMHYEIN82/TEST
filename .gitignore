@@ -1,0 +1,5 @@
+node_modules/
+generator/*.docx
+~$*.docx
+.DS_Store
+Thumbs.db
