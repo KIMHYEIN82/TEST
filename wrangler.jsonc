@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers 배포 설정: web 폴더만 정적 사이트로 공개합니다.
+  // "name"은 Cloudflare 대시보드의 프로젝트(Worker) 이름과 같아야 합니다.
+  "name": "railway-safety-quiz",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./web"
+  }
+}
