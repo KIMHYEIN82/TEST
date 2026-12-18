@@ -605,7 +605,7 @@
   /* ── 시작 ─────────────────────────────────────────── */
   storageOk = checkStorage();
   view.innerHTML = '<p class="loading">문제를 불러오는 중…</p>';
-  fetch('data/questions.json', { cache: 'no-cache' })
+  fetch('questions.json', { cache: 'no-cache' })
     .then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
     .then(function (data) {
       bank = RailBank.validateBank(data);
